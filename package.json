@@ -1,0 +1,6 @@
+{
+  "name": "blog-platform",
+  "private": true,
+  "scripts": { "start": "node --env-file=.env server.js" },
+  "dependencies": { "bcryptjs": "^2.4.3", "express": "^5.1.0", "jsonwebtoken": "^9.0.2", "pg": "^8.13.0" }
+}
